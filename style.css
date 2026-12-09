@@ -1038,3 +1038,65 @@ button.close-overlay {
     transition: none;
   }
 }
+
+.about-identity {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
+
+.about-identity .profile-img {
+  order: 1;
+}
+
+.about-identity .about-header-text {
+  order: 2;
+}
+
+.current-reading {
+  margin-top: 50px;
+}
+
+.current-reading h2 {
+  margin-bottom: 20px;
+}
+
+.reading-books {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.reading-book {
+  width: 150px;
+}
+
+.reading-book-cover {
+  width: 150px;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-right: 20px;
+}
+
+.book-caption {
+  margin-top: 20px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.book-caption strong,
+.book-caption span {
+  display: block;
+}
+
+.book-caption strong {
+  font-weight: 600;
+}
