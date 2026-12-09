@@ -1100,3 +1100,28 @@ button.close-overlay {
 .book-caption strong {
   font-weight: 600;
 }
+
+
+@media (max-width: 800px) {
+  .about-identity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .about-identity .profile-img {
+    order: 1;
+  }
+
+  .about-identity .about-header-text {
+    order: 2;
+    width: 100%;
+    text-align: center;
+  }
+
+  .profile-links {
+    justify-content: center;
+  }
+}
+
